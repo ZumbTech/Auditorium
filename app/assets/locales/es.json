@@ -5,7 +5,11 @@
   "previous": "Anterior",
   "back": "Atrás",
   "next": "Siguiente",
+  "previous": "Anterior",
+  "back": "Atrás",
+  "next": "Siguiente",
   "view": "Ver",
+  "join": "Unirme",
   "join": "Unirme",
   "edit": "Editar",
   "save": "Guardar",
@@ -14,35 +18,46 @@
   "report": "Reportar",
   "share": "Compartir",
   "cancel": "Cancelar",
+  "reset":   "Resetear",
   "close": "Cerrar",
   "delete": "Borrar",
   "copy": "Copiar enlace de acceso",
+  "copy_viewer_code": "Copiar código del observador",
+  "copy_moderator_code": "Copiar código del moderador",
   "or": "O",
-  "online": "Online",
+  "online": "En línea",
   "help_center": "Centro de Ayuda",
+  "are_you_sure": "¿Estás seguro?",
   "are_you_sure": "¿Estás seguro?",
   "return_home": "Volver al Inicio",
   "created_at": "Creado el",
+  "view_recordings": "Ver grabaciones",
+  "join_session": "Unirme a la sesión",
   "no_result_search_input": "No se han encontrado resultados para \"{{ searchInput }}\"",
   "action_permanent": "Esta acción no se puede revertir.",
   "homepage": {
-    "welcome_bbb": "Bienvenido a Lessons 8.0 Auditorium.",
-    "bigbluebutton_description": "Lessons 8.0 Auditorium es un sistema de conferencias para clases en línea. La plataforma maximiza el tiempo para el aprendizaje aplicado al permitir a los estudiantes colaborar y recibir retroalimentación en tiempo real.",
+    "welcome_bbb": "Bienvenido a {{appName}}.",
+    "bigbluebutton_description": "{{appName}} es un sistema de conferencias para clases en línea. La plataforma maximiza el tiempo para el aprendizaje aplicado al permitir a los estudiantes colaborar y recibir retroalimentación en tiempo real.",
     "greenlight_description": "Crea tus propias salas para albergar sesiones, o únete a otras mediante un breve y cómodo enlace.",
-    "learn_more": "Aprende más acerca de Lessons 8.0",
+    "learn_more": "Aprende más acerca de {{appName}}",
     "explore_features": "Explora nuestras características",
     "meeting_title": "Inicia una sesión de vídeo",
     "meeting_description": "Inicia una clase virtual con vídeo, audio, pantalla compartida, chat y todas las herramientas necesarias para el aprendizaje aplicado.",
     "recording_title": "Graba tus sesiones de vídeo",
-    "recording_description": "Graba las sesiones de Lessons 8.0 Auditorium y compártelas con los alumnos para repasar y reflexionar sobre el material.",
+    "recording_description": "Graba las sesiones de {{appName}} y compártelas con los alumnos para repasar y reflexionar sobre el material.",
     "settings_title": "Gestiona tus salas",
     "settings_description": "Configura tus salas y ajustes de conferencias para estar al mando de un ambiente eficaz.",
     "and_more_title": "¡Y más!",
-    "and_more_description": "Lessons 8.0 Auditorium ofrece herramientas integradas para el aprendizaje aplicado y está diseñado para ahorrarte tiempo durante la clase.",
+    "and_more_description": "{{appName}} ofrece herramientas integradas para el aprendizaje aplicado y está diseñado para ahorrarte tiempo durante la clase.",
     "enter_meeting_url": "Escribe el enlace de acceso",
-    "enter_meeting_url_instruction": "Por favor, introduce la URL de tu clase o reunión en el campo de abajo."
+    "enter_meeting_url_instruction": "Por favor, introduce la URL de tu clase o reunión en el campo de abajo.",
+    "footer_copyright": ""
   },
   "authentication": {
+    "sign_in": "Iniciar sesión",
+    "sign_up": "Registrarme",
+    "sign_out": "Cerrar sesión",
+    "email": "Correo electrónico",
     "sign_in": "Iniciar sesión",
     "sign_up": "Registrarme",
     "sign_out": "Cerrar sesión",
@@ -51,9 +66,14 @@
     "confirm_password": "Confirmar contraseña",
     "enter_email": "Escribe tu correo electrónico",
     "enter_name": "Escribe tu nombre",
+    "enter_email": "Escribe tu correo electrónico",
+    "enter_name": "Escribe tu nombre",
     "remember_me": "Recordarme",
     "forgot_password": "Olvidé mi contraseña",
+    "forgot_password": "Olvidé mi contraseña",
     "dont_have_account": "¿No tienes una cuenta?",
+    "create_account": "Crear cuenta",
+    "create_an_account": "Crea una cuenta",
     "create_account": "Crear cuenta",
     "create_an_account": "Crea una cuenta",
     "already_have_account": "¿Ya tienes una cuenta?"
@@ -65,6 +85,8 @@
     "email_address": "Correo electrónico",
     "authenticator": "Autenticador",
     "full_name": "Nombre completo",
+    "no_user_found": "Usuario no encontrado",
+    "type_three_characters": "Por favor escribe tres (3) caracteres o más para mostrar los otros usuarios.",
     "no_user_found": "Usuario no encontrado",
     "type_three_characters": "Por favor escribe tres (3) caracteres o más para mostrar los otros usuarios.",
     "search_not_found": "No se encontraron usuarios",
@@ -79,6 +101,7 @@
       "account_info": "Infrmación de la cuenta",
       "delete_account": "Eliminar cuenta",
       "change_password": "Cambiar contraseña",
+      "set_password": "Set Your New Password",
       "reset_password": "Restablecer contraseña",
       "update_account_info": "Actualizar información de la cuenta",
       "current_password": "Contraseña actual",
@@ -86,16 +109,23 @@
       "confirm_password": "Confirmar contraseña",
       "permanently_delete_account": "Borrar tu cuenta permanentemente",
       "delete_account_description": "Si decides eliminar tu cuenta, NO podrás recuperarla. \n Se eliminará toda la información relativa a tu cuenta, incluidos los ajustes, las salas y las grabaciones.",
+      "permanently_delete_account": "Borrar tu cuenta permanentemente",
+      "delete_account_description": "Si decides eliminar tu cuenta, NO podrás recuperarla. \n Se eliminará toda la información relativa a tu cuenta, incluidos los ajustes, las salas y las grabaciones.",
       "delete_account_confirmation": "Sí, quiero eliminar mi cuenta",
+      "are_you_sure_delete_account": "¿Estás seguro que quieres eliminar tu cuenta?"
       "are_you_sure_delete_account": "¿Estás seguro que quieres eliminar tu cuenta?"
     },
     "avatar": {
       "upload_avatar": "Cargar Avatar",
       "delete_avatar": "Borrar Avatar",
       "crop_avatar": "Recortar Avatar"
+      "upload_avatar": "Cargar Avatar",
+      "delete_avatar": "Borrar Avatar",
+      "crop_avatar": "Recortar Avatar"
     },
     "pending": {
       "title": "Registro pendiente",
+      "message": "Gracias por registrarte. Tu cuenta está pendiente de aprobación por un administrador."
       "message": "Gracias por registrarte. Tu cuenta está pendiente de aprobación por un administrador."
     }
   },
@@ -106,15 +136,26 @@
     "add_new_room": "+ Nueva sala",
     "create_room": "Crear sala",
     "delete_room": "Borrar sala",
+    "delete_room": "Borrar sala",
     "create_new_room": "Crear nueva sala",
+    "enter_room_name": "Esribe el nombre de la sala",
     "enter_room_name": "Esribe el nombre de la sala",
     "shared_by": "compartido por ",
     "last_session": "Última sesión: {{ localizedTime }}",
     "no_last_session": "No se han creado sesiones anteriores",
+    "no_last_session": "No se han creado sesiones anteriores",
     "search_not_found": "No se encontraron salas",
     "rooms_list_is_empty": "¡No tienes ninguna sala aún!",
     "rooms_list_empty_create_room": "Crea tu primera sala haciendo clic en el botón de abajo e introduciendo un nombre de sala.",
+    "rooms_list_is_empty": "¡No tienes ninguna sala aún!",
+    "rooms_list_empty_create_room": "Crea tu primera sala haciendo clic en el botón de abajo e introduciendo un nombre de sala.",
     "meeting": {
+      "start_meeting": "Iniciar sesión de vídeo",
+      "join_meeting": "Unirme",
+      "meeting_invitation": "Has sido invitado a unirte",
+      "meeting_not_started": "La sesión aún no ha empezado",
+      "join_meeting_automatically": "Te unirás automáticamente cuando la sesión inicie",
+      "recording_consent": "Reconozco que esta sesión puede ser grabada. Esto puede incluir mi voz y vídeo si está habilitado."
       "start_meeting": "Iniciar sesión de vídeo",
       "join_meeting": "Unirme",
       "meeting_invitation": "Has sido invitado a unirte",
@@ -125,14 +166,21 @@
     "presentation": {
       "presentation": "Presentación",
       "click_to_upload": "Click para subir",
+      "click_to_upload": "Click para subir",
       "drag_and_drop": " o arrastra y suelta",
       "upload_description": "Carga cualquier documento ofimático o archivo PDF. Dependiendo del tamaño del archivo, es posible que se necesite más tiempo para cargarlo antes de poder utilizarlo.",
+      "delete_presentation": "Borrar presentación",
       "are_you_sure_delete_presentation": "¿Estás seguro de borrar esta presentación?"
     },
     "shared_access": {
       "access": "Acceso",
       "add_share_access": "+ Compartir acceso",
+      "add_share_access": "+ Compartir acceso",
       "share_room_access": "Compartir acceso a la sala",
+      "add_some_users": "¡Tiempo de añadir algunos usuarios!",
+      "add_some_users_description": "Para añadir nuevos usuarios, clic en el botón de abajo y busca o selecciona los usuarios con los que deseas compartir esta sala.",
+      "delete_shared_access": "Borrar acceso compartido",
+      "are_you_sure_delete_shared_access": "¿Estás seguro de eliminar este acceso compartido?"
       "add_some_users": "¡Tiempo de añadir algunos usuarios!",
       "add_some_users_description": "Para añadir nuevos usuarios, clic en el botón de abajo y busca o selecciona los usuarios con los que deseas compartir esta sala.",
       "delete_shared_access": "Borrar acceso compartido",
@@ -149,21 +197,40 @@
       "allow_any_user_to_start": "Permitir a cualquier usuario unirse a esta sala",
       "all_users_join_as_mods": "Todos los usuarios se unen como Moderadores",
       "mute_users_on_join": "Silenciar a los usuarios cuando se unen",
+      "settings": "Ajustes",
+      "room_name": "Nombre de la sala",
+      "user_settings": "Ajustes de usuarios",
+      "allow_room_to_be_recorded": "Permitir que las salas sean grabadas",
+      "require_signed_in": "Exigir a los usuarios que inicien sesión antes de unirse",
+      "require_signed_in_message": "Debes iniciar sesión para unirte a esta sala.",
+      "require_mod_approval": "Requerir la aprobación del Moderador antes de unirse",
+      "allow_any_user_to_start": "Permitir a cualquier usuario unirse a esta sala",
+      "all_users_join_as_mods": "Todos los usuarios se unen como Moderadores",
+      "mute_users_on_join": "Silenciar a los usuarios cuando se unen",
       "generate": "Generar",
       "access_code": "Código de acceso",
+      "mod_access_code": "Código de acceso del Moderador",
+      "mod_access_code_optional": "Código de acceso del Moderador (optional)",
+      "access_code_required": "Por favor introduce el código de acceso",
       "mod_access_code": "Código de acceso del Moderador",
       "mod_access_code_optional": "Código de acceso del Moderador (optional)",
       "access_code_required": "Por favor introduce el código de acceso",
       "wrong_access_code": "Código de acceso incorrecto",
       "generate_viewers_access_code": "Generar código de acceso para Espectadores",
       "generate_mods_access_code": "Generar código de acceso para Moderadores",
+      "server_tag": "Selecciona el tipo de servidor para esta sala",
+      "default_tag_name": "Por defecto",
+      "server_tag_desired": "Deseado",
+      "server_tag_required": "Requerido",
       "are_you_sure_delete_room": "¿Estás seguro de eliminar esta sala?"
     }
   },
   "recording": {
     "recording": "Grabación",
     "recordings": "Grabaciones",
+    "processing": "Procesando grabaciones...",
     "name": "Nombre",
+    "length": "Longitud",
     "length": "Longitud",
     "users": "Usuarios",
     "visibility": "Visibilidad",
@@ -171,26 +238,36 @@
     "published": "Publicado",
     "unpublished": "No publicado",
     "protected": "Protegido",
+    "public": "Público",
+    "public_protected": "Público/Protegido",
     "length_in_minutes": "{{recording.length}} min.",
     "processing_recording": "Procesando la grabación, esto puede durar varios minutos...",
     "copy_recording_urls": "Copiar Url(s) de la grabación",
     "recordings_list_empty": "¡No tienes grabaciones aún!",
+    "public_recordings_list_empty": "¡No hay grabaciones públicas aún!",
     "recordings_list_empty_description": "Las grabaciones aparecerán aquí después de iniciar una sesión y grabarla.",
+    "public_recordings_list_empty_description": "Las grabaciones aparecerán aquí cuando estén disponibles.",    
     "delete_recording": "Borrar grabación",
     "are_you_sure_delete_recording": "¿Estás seguro de borrar esta grabación?",
     "search_not_found": "No se encontraron grabaciones"
   },
   "admin": {
     "admin_panel": "Panel de Administrador",
+    "admin_panel": "Panel de Administrador",
     "manage_users": {
       "manage_users": "Gestionar usuarios",
       "active": "Activar",
+      "manage_users": "Gestionar usuarios",
+      "active": "Activar",
       "approve": "Aprobar",
+      "decline": "Declinar",
       "decline": "Declinar",
       "pending": "Pendiente",
       "banned": "Baneado",
       "ban": "Banear",
       "unban": "Desbanear",
+      "unverified": "No verificado",
+      "verify": "Verificar",
       "deleted": "Borrar",
       "invited_tab": "Invitados",
       "invite_user": "Invitar usuario",
@@ -205,6 +282,9 @@
       "create_account": "Crear cuenta",
       "create_room": "Crear sala",
       "create_new_room": "Crear nueva sala",
+      "create_account": "Crear cuenta",
+      "create_room": "Crear sala",
+      "create_new_room": "Crear nueva sala",
       "user_created_at": "Creado: {{localizedTime}}",
       "are_you_sure_delete_account": "¿Estás seguro de eliminar la cuenta de {{user.name}}?",
       "delete_account_warning": "Si decides eliminar esta cuenta, NO podrás recuperarla.",
@@ -214,19 +294,31 @@
       "empty_pending_users_subtext": "¡Cuando el estado de un usuario cambie a pendiente, aparecerá aquí.",
       "empty_banned_users": "¡Aún no hay usuarios baneados en este servidor!",
       "empty_banned_users_subtext": "Cuando el estado de un usuario cambie a baneado, aparecerá aquí.",
+      "empty_unverified_users": "No hay usuario sin verificar en este servidor!",
+      "empty_unverified_users_subtext": "Los usuarios no verificados aparecerán aquí.",      
       "empty_invited_users": "¡Aún no hay usuarios invitados en este servidor!",
       "empty_invited_users_subtext": "Cuando el estado de un usuario cambie a invitado, aparecerá aquí.",
       "invited": {
         "time_sent": "Tiempo enviado",
-        "valid": "Válido"
+        "valid": "Válido",
+        "revoke": "Revocar"
       }
     },
     "server_rooms": {
       "server_rooms": "Salas del servidor",
+      "server_rooms": "Salas del servidor",
       "name": "Nombre",
       "owner": "Propietario",
       "room_id": "ID de sala",
+      "room_id": "ID de sala",
       "participants": "Participantes",
+      "status": "Estatus",
+      "running": "Iniciada",
+      "not_running": "No iniciada",
+      "active": "Activa",
+      "current_session": "Sesión actual: {{lastSession}}",
+      "last_session": "Última sesión: {{localizedTime}}",
+      "no_meeting_yet": "No hay salas aún.",
       "status": "Estatus",
       "running": "Iniciada",
       "not_running": "No iniciada",
@@ -238,19 +330,31 @@
       "resync_recordings": "Re-Sincronizar grabaciones",
       "empty_room_list": "¡Aún no hay salas en el servidor!",
       "empty_room_list_subtext": "Las salas aparecerán aquí luego de inciar tu primera sala."
+      "resync_recordings": "Re-Sincronizar grabaciones",
+      "empty_room_list": "¡Aún no hay salas en el servidor!",
+      "empty_room_list_subtext": "Las salas aparecerán aquí luego de inciar tu primera sala."
     },
     "server_recordings": {
+      "server_recordings": "Grabaciones del servidor",
+      "latest_recordings": "Últimas grabaciones",
       "server_recordings": "Grabaciones del servidor",
       "latest_recordings": "Últimas grabaciones",
       "no_recordings_found": "No se encontraron grabaciones."
     },
     "site_settings": {
       "site_settings": "Ajustes del sitio",
-      "customize_greenlight": "Personalizar Lessons 8.0 Auditorium",
+      "customize_greenlight": "Personalizar {{appName}}",
       "appearance": {
         "appearance": "Apariencia",
         "brand_color": "Color de la marca",
+        "brand_color": "Color de la marca",
         "regular": "Regular",
+        "lighten": "Claro",
+        "brand_image": "Imagen de la marca",
+        "click_to_upload": "Click para subir",
+        "drag_and_drop": " o arrastra y suelta",
+        "upload_brand_image_description": "Carga cualquier archivo PNG, JPG o SVG. Dependiendo del tamaño del archivo, es posible que se necesite más tiempo para cargarlo antes de poder utilizarlo.",
+        "remove_branding_image": "Borrar imagen de marca"
         "lighten": "Claro",
         "brand_image": "Imagen de la marca",
         "click_to_upload": "Click para subir",
@@ -264,8 +368,18 @@
         "privacy": "Privacidad y Protección de Datos",
         "privacy_policy": "Privacidad y Protección de Datos",
         "change_term_links": "Cambiar los enlaces de términos que aparecen en la parte inferior de la página",
+        "terms": "Términos & Condiciones",
+        "privacy": "Privacidad y Protección de Datos",
+        "privacy_policy": "Privacidad y Protección de Datos",
+        "change_term_links": "Cambiar los enlaces de términos que aparecen en la parte inferior de la página",
         "change_privacy_link": "Cambiar el enlace de privacidad que aparece en la parte inferior de la página",
+        "helpcenter": "Centro de ayuda",
+        "change_helpcenter_link": "Change the help center link that appears under the profile dropdown",
+        "maintenance": "Maintenance Banner",
+        "change_maintenance_text": "Change the maintenance banner text that appears in the header",
         "change_url": "Cambiar URL",
+        "set_text": "Establecer texto",
+        "clear_banner": "Eliminar banner",
         "enter_link": "Introduce el enlace aquí"
       },
       "settings": {
@@ -273,7 +387,15 @@
         "allow_users_to_share_rooms": "Permitir a los usuarios a compartir salas",
         "allow_users_to_share_rooms_description": "Si se desactiva, el botón desaparecerá del menú desplegable de opciones de sala, lo que impedirá que los usuarios compartan salas.",
         "allow_users_to_preupload_presentation": "Permitir a los usuarios pre-cargar las presentaciones",
-        "allow_users_to_preupload_presentation_description": "Los usuarios pueden cargar previamente una presentación para utilizarla como presentación predeterminada para esa sala específica"
+        "allow_users_to_preupload_presentation_description": "Los usuarios pueden cargar previamente una presentación para utilizarla como presentación predeterminada para esa sala específica",
+        "show_sign_in_on_room_join": "Mostrar enlace de acceso al unirse a la sala",
+        "show_sign_in_on_room_join_description": "Si el usuario no ha iniciado sessión aparecera un enlace de acceso debajo de la tarjeta al entrar a la sala",
+        "default_visibility": "Visibilidad de la grabación por defecto",
+        "default_visibility_description": "Todas las grabaciones nuevas tendrán esta visibilidad por defecto",
+        "session_timeout": "Expiración de la sessión",
+        "session_timeout_description": "puedes configurar la expiración de la sesión en 1 día por defecto o la cookie de sesión extendida de 7 días",
+        "default_session_timeout": "(1 día) por defecto",
+        "extended_session_timeout": "(7 días) extendida"
       },
       "registration": {
         "registration": "Registro",
@@ -281,7 +403,7 @@
         "role_mapping_by_email_description": "Asigna el usuario a un rol utilizando su correo electrónico. Debe tener el formato: rol1=correo1, rol2=correo2",
         "enter_role_mapping_rule": "Introduce una regla de mapeo de rol",
         "resync_on_login": "Resincronización de datos de usuario en cada inicio de sesión",
-        "resync_on_login_description": "Resincronizar la información de un usuario cada vez que inicie sesión, haciendo que el proveedor de autenticación externo coincida siempre con la información de Lessons 8.0 Auditorium.",
+        "resync_on_login_description": "Resincronizar la información de un usuario cada vez que inicie sesión, haciendo que el proveedor de autenticación externo coincida siempre con la información de {{appName}}.",
         "default_role": "Rol por defecto",
         "default_role_description": "El rol por defecto para asignar a cada nuevo usuario",
         "registration_method": "Método de registro",
@@ -290,10 +412,18 @@
           "open": "Registro abirtoOpen Registration",
           "invite": "Unirse por invitación",
           "approval": "Aprobar/Declinar"
-        }
+        },
+        "allowed_domains": "Dominios de correos permitidos",
+        "allowed_domains_signup_description": "Permitir dominios de correos específicos al registrarse. Debe tener el formato: @test.com,domain.com",
+        "enter_allowed_domains_rule" : "Escribe los dominios permitidos"
       }
     },
     "room_configuration": {
+      "room_configuration": "Configuración de sala",
+      "default": "Opcional (por defecto: habilitado)",
+      "optional": "Opcional (por defecto: deshabilitado)",
+      "enabled": "Forzar Habilitado",
+      "disabled": "Deshabilitado",
       "room_configuration": "Configuración de sala",
       "default": "Opcional (por defecto: habilitado)",
       "optional": "Opcional (por defecto: deshabilitado)",
@@ -303,7 +433,7 @@
         "allow_room_to_be_recorded": "Permitir que las salas sean grabadas",
         "allow_room_to_be_recorded_description": "Permite a los propietarios de las salas especificar si desean la opción de grabar una sala o no. Si está activada, el moderador deberá hacer clic en el botón \"Grabar\" una vez iniciada la sesión.",
         "require_user_signed_in": "Exigir a los usuarios que inicien sesión antes de unirse",
-        "require_user_signed_in_description": "Sólo permite a los usuarios con una cuenta Lessons 8.0 Auditorium unirse a la sala. Si no han iniciado sesión, serán redirigidos a la página de inicio de sesión al intentar unirse a una sala.",
+        "require_user_signed_in_description": "Sólo permite a los usuarios con una cuenta {{appName}} unirse a la sala. Si no han iniciado sesión, serán redirigidos a la página de inicio de sesión al intentar unirse a una sala.",
         "require_mod_approval": "Requerir la aprobación del Moderador antes de unirse",
         "require_mod_approval_description": "Avisa al moderador de la sesión cuando un usuario intenta unirse. Si el usuario es aprobado, podrá unirse a la sala.",
         "allow_any_user_to_start_meeting": "Permitir a cualquier usuario iniciar una sala",
@@ -311,6 +441,11 @@
         "allow_users_to_join_as_mods": "Todos los usuarios se unen como Moderadores",
         "allow_users_to_join_as_mods_description": "Dar a todos los usuarios los privilegios de Moderador cuando se unen a la sala.",
         "mute_users_on_join": "Silenciar a los usuarios cuando se unen",
+        "mute_users_on_join_description": "Silencia automáticamente al usuario cuando se une a la sala",
+        "viewer_access_code": "Código de acceso de Espectador",
+        "viewer_access_code_description": "Permite a los propietarios de las salas disponer de un código alfanumérico aleatorio que pueden compartir con los usuarios. El código, si se genera, será necesario para que los usuarios se unan a las sesiones de la sala.",
+        "mod_access_code": "Código de acceso del Moderador",
+        "mod_access_code_description": "Permite a los propietarios de las salas disponer de un código alfanumérico aleatorio que pueden compartir con los usuarios. El código, si se genera, no será necesario y cuando se utilice en cualquier sesión de sala se unirá al usuario como moderador."
         "mute_users_on_join_description": "Silencia automáticamente al usuario cuando se une a la sala",
         "viewer_access_code": "Código de acceso de Espectador",
         "viewer_access_code_description": "Permite a los propietarios de las salas disponer de un código alfanumérico aleatorio que pueden compartir con los usuarios. El código, si se genera, será necesario para que los usuarios se unan a las sesiones de la sala.",
@@ -326,7 +461,14 @@
       "manage_roles": "Gestionar roles",
       "delete_role": "Borrar rol",
       "are_you_sure_delete_role": "¿Estás seguro de eliminar este rol?",
+      "manage_roles": "Gestionar roles",
+      "delete_role": "Borrar rol",
+      "are_you_sure_delete_role": "¿Estás seguro de eliminar este rol?",
       "enter_role_name": "Introduce un nombre de rol",
+      "add_role": "+ Crear rol",
+      "create_role": "Crear rol",
+      "create_new_role": "Crea un nuevo rol",
+      "no_role_found": "No se encontró el rol.",
       "add_role": "+ Crear rol",
       "create_role": "Crear rol",
       "create_new_role": "Crea un nuevo rol",
@@ -342,7 +484,9 @@
         "manage_site_settings": "Permite a los usuarios de este rol a gestionar los ajustes del sistema",
         "manage_roles": "Permite a los usuarios de este rol editar otros roles",
         "shared_list": "Incluir a los usuarios de este rol en el listado para salas compartidas",
-        "room_limit": "Límite de sala"
+        "room_limit": "Límite de salas",
+        "email_on_signup": "Receive an email when a new user signs up",
+        "allowed_recording_visibility": "Allowed recording visibilities"
       }
     }
   },
@@ -353,16 +497,20 @@
         "user_updated": "El usuario ha sido actualizado.",
         "user_deleted": "El usuario se ha eliminado.",
         "avatar_updated": "El avatar se ha actualizado.",
+        "password_changed": "Successfully updated your password. Please sign in again.",
         "password_updated": "La contraseña se ha actualizado.",
         "account_activated": "Tu cuenta ha sido activada.",
         "activation_email_sent": "Se ha enviado un correo electrónico con las instrucciones para activar tu cuenta.",
         "reset_pwd_email_sent": "Se ha enviado un correo electrónico con las instructiones para recuperar tu contraseña."
+        "reset_pwd_email_sent": "Se ha enviado un correo electrónico con las instructiones para recuperar tu contraseña."
       },
       "session": {
+        "signed_out": "has cerrado sesión."
         "signed_out": "has cerrado sesión."
       },
       "room": {
         "room_created": "Se ha creado una nueva sala.",
+        "room_updated": "La sala se ha actualizado.",
         "room_updated": "La sala se ha actualizado.",
         "room_deleted": "Se ha eliminado la sala.",
         "room_shared": "Se ha compartido la sala.",
@@ -375,9 +523,20 @@
         "joining_meeting": "Uniéndote a la sala...",
         "meeting_started": "Sesión de vídeo iniciada.",
         "access_code_copied": "El código de acceso se ha copiado.",
+        "room_unshared": "La sala ya no es compartida.",
+        "recordings_synced": "La grabación de la sala se ha sincronizado.",
+        "room_configuration_updated": "La configuración de la sala se ha actualizado.",
+        "room_setting_updated": "Se ha actualizado los ajustes de la sala.",
+        "presentation_updated": "La presentación se ha actualizado.",
+        "presentation_deleted": "La presentción se ha eliminado.",
+        "joining_meeting": "Uniéndote a la sala...",
+        "meeting_started": "Sesión de vídeo iniciada.",
+        "access_code_copied": "El código de acceso se ha copiado.",
         "access_code_generated": "Se ha generado un nuevo código de acceso.",
         "access_code_deleted": "El código de acceso se ha eliminado.",
-        "copied_meeting_url": "Se ha copiado la URL de la sesión. El enlace se puede utilizar para unirse a la sala."
+        "copied_meeting_url": "Se ha copiado la URL de la sesión. El enlace se puede utilizar para unirse a la sala.",
+        "copied_viewer_code": "The viewer access code has been copied.",
+        "copied_moderator_code": "The moderator access code has been copied."
       },
       "site_settings": {
         "site_setting_updated": "Se han actualizado los ajustes del sitio.",
@@ -385,9 +544,16 @@
         "brand_image_updated": "La imagen de la marca se ha actualizado.",
         "brand_image_deleted": "La imagen de la marca se ha eliminado.",
         "privacy_policy_updated": "La Política de Privacidad se ha actualizado.",
-        "terms_of_service_updated": "Los Términos del Servicio se han actualizado."
+        "helpcenter_updated": "The help center link has been updated.",
+        "terms_of_service_updated": "Los Términos del Servicio se han actualizado.",
+        "maintenance_updated": "The maintenance banner has been updated.",
+        "allowed_domains_signup_updated": "The allowed email domains have been updated."
       },
       "recording": {
+        "recording_visibility_updated": "La visibilidad de la grabación se ha actualizado.",
+        "recording_name_updated": "El nombre de la grabación se ha actualizado.",
+        "recording_deleted": "La grabación se ha eliminado.",
+        "copied_urls": "La URL de la grabación se ha copiado."
         "recording_visibility_updated": "La visibilidad de la grabación se ha actualizado.",
         "recording_name_updated": "El nombre de la grabación se ha actualizado.",
         "recording_deleted": "La grabación se ha eliminado.",
@@ -398,18 +564,25 @@
         "role_updated": "Se ha actualizado el rol.",
         "role_deleted": "Se ha eliminado el rol.",
         "role_permission_updated": "El permiso del rol se ha actualizado."
+        "role_updated": "Se ha actualizado el rol.",
+        "role_deleted": "Se ha eliminado el rol.",
+        "role_permission_updated": "El permiso del rol se ha actualizado."
       },
       "invitations": {
-        "invitation_sent": "Se ha enviado una invitación."
+        "invitation_sent": "Se ha enviado una invitación.",
+        "invitation_revoked": "An invitation has been revoked"
       }
     },
     "error": {
       "problem_completing_action": "No se ha podido completar la acción. \n Por favor intenta nuevamente.",
+      "server_type_unavailable": "The required server type is unavailable. Please select a different type in the room settings.",
       "file_type_not_supported": "El tipo de archivo no está soportado.",
       "file_size_too_large": "El tamaño del archivo es demasiado grande.",
       "file_upload_error": "El archivo no puede ser subido.",
       "signin_required": "Debes iniciar sesión para acceder a esta página.",
+      "malware_detected": "Malware Detected! The file you uploaded may contain malware. Please check your file and try again.",
       "roles": {
+        "role_assigned": "Este rol no se puede eliminar, se ha asignado a al menos un usuario."
         "role_assigned": "Este rol no se puede eliminar, se ha asignado a al menos un usuario."
       },
       "users": {
@@ -419,11 +592,19 @@
         "old_password": "La contraseña introducida es incorrecta.",
         "pending": "Tu registro está pendiente de aprobación por un administrador. Por favor inténtalo más tarde.",
         "banned": "No tienes acceso a esta aplicación. Por favor contacta a el administrador si crees que esto es un error."
+        "signup_error": "No has podido ser autenticado. Por favor contacta con el administrador.",
+        "invalid_invite": "Tu token de invitación es incorrecto. Por favor contacta con el administrador para recibir un nuevo token.",
+        "email_exists": "Ya existe una cuenta con este correo electrónico. Por favor inténtalo con otro correo electrónico.",
+        "old_password": "La contraseña introducida es incorrecta.",
+        "pending": "Tu registro está pendiente de aprobación por un administrador. Por favor inténtalo más tarde.",
+        "banned": "No tienes acceso a esta aplicación. Por favor contacta a el administrador si crees que esto es un error."
       },
       "rooms": {
         "room_limit": "La sala no puede ser creada porque se alcanzó el límite."
+        "room_limit": "La sala no puede ser creada porque se alcanzó el límite."
       },
       "session": {
+        "invalid_credentials": "El usuario o la contraseña son incorrectos. Por favor verifica tus credenciales e intenta nuevamente."
         "invalid_credentials": "El usuario o la contraseña son incorrectos. Por favor verifica tus credenciales e intenta nuevamente."
       }
     }
@@ -431,15 +612,17 @@
   "global_error_page": {
     "title": "Error",
     "message": "Opps, algo ha salido mal. Si el incidente persiste, por favor contacta con el administrador."
+    "message": "Opps, algo ha salido mal. Si el incidente persiste, por favor contacta con el administrador."
   },
   "not_found_error_page": {
     "title": "Página no encontrada",
+    "message": "Lo sentimos, la página que intentas acceder no se encuentra."
     "message": "Lo sentimos, la página que intentas acceder no se encuentra."
   },
   "account_activation_page": {
     "title": "Activación de cuenta",
     "account_unverified": "Tu cuenta no ha sido verificada aún.",
-    "message": "Para utilizar Lessons 8.0 Auditorium, verifica tu cuenta siguiendo las instrucciones del correo electrónico de activación que te enviamos.",
+    "message": "Para utilizar {{appName}}, verifica tu cuenta siguiendo las instrucciones del correo electrónico de activación que te enviamos.",
     "resend_activation_link": "Si no has recibido un correo electrónico de activación o si tienes problemas para utilizarlo, has clic en el botón de abajo para solicitar un nuevo correo electrónico de activación.",
     "resend_btn_lbl": "Re-enviar verificación"
   },
@@ -449,8 +632,15 @@
         "required": "Por favor introduce el nombre completo",
         "min": "El nombre debe contener al menos 2 caracteres",
         "max": "El nombre debe contener 255 caracteres máximo"
+        "required": "Por favor introduce el nombre completo",
+        "min": "El nombre debe contener al menos 2 caracteres",
+        "max": "El nombre debe contener 255 caracteres máximo"
       },
       "email": {
+        "required": "Por favor introduce un correo electrónico",
+        "email": "El correo introducido no es válido",
+        "min": "El correo debe tener al menos 6 caracteres",
+        "max": "El correo debe contener 255 caracteres máximo"
         "required": "Por favor introduce un correo electrónico",
         "email": "El correo introducido no es válido",
         "min": "El correo debe tener al menos 6 caracteres",
@@ -458,27 +648,35 @@
       },
       "password": {
         "required": "Por favor introduce una contraseña",
-        "match": "La contrasena debe contener al menos",
+        "match": "La contrasena debe contener al menos:",
         "min": "- Ocho caracteres",
         "lower": "- Una letra minúscula",
         "upper": "- Una letra mayúscula",
         "digit": "- Un dígito",
         "symbol": "- Un símbolo",
         "max": "La contraseña debe contener 255 caracteres máximo"
+        "max": "La contraseña debe contener 255 caracteres máximo"
       },
       "password_confirmation": {
+        "required": "Por favor introduce la confirmación de contraseña",
         "required": "Por favor introduce la confirmación de contraseña",
         "match": "Las contraseñas no coinciden"
       },
       "emails": {
         "required": "Por favor introduce al menos un correo electrónico válido",
         "list": "Por favor introduce una lista de correos válidos separados por coma (usuario@ejemplo.com,usuario1@ejemplo.com,usuario2@ejemplo.com)"
+        "required": "Por favor introduce al menos un correo electrónico válido",
+        "list": "Por favor introduce una lista de correos válidos separados por coma (usuario@ejemplo.com,usuario1@ejemplo.com,usuario2@ejemplo.com)"
       },
       "role_name": {
+        "required": "Por favor escribe el nombre del rol"
         "required": "Por favor escribe el nombre del rol"
       },
       "role": {
         "limit": {
+          "required": "Por favor introduce el límite de salas",
+          "min": "Mínimo permitido es 0",
+          "max": "Máximo permitido es 100"
           "required": "Por favor introduce el límite de salas",
           "min": "Mínimo permitido es 0",
           "max": "Máximo permitido es 100"
@@ -490,11 +688,22 @@
       "room": {
         "name": {
           "required": "Por favor introduce el nombre de la sala.",
+          "required": "Por favor introduce el nombre de la sala.",
           "min": "El nombre debe tener al menos 2 caracteres"
+        }
+      },
+      "room_join": {
+        "name": {
+          "required": "Por favor escribe tu nombre."
         }
       },
       "url": {
         "invalid": "URL incorrecta"
+      },
+      "text_form": {
+        "value": {
+          "required": "Please enter some message"
+        }
       }
     },
     "room": {
@@ -505,22 +714,42 @@
         }
       }
     },
+    "room_join": {
+      "fields": {
+        "name": {
+            "label": "Name",
+            "placeholder": "Enter your name"
+        },
+        "access_code": {
+          "label": "Access Code",
+          "placeholder": "Enter the access code"
+        },
+        "recording_consent": {
+          "label": "I acknowledge that this session may be recorded. This may include my voice and video if enabled."
+        }
+      }
+    },
     "user": {
       "signup": {
         "fields": {
           "full_name": {
+            "label": "Nombre completo",
             "label": "Nombre completo",
             "placeholder": "Introduce tu nombre completo"
           },
           "email": {
             "label": "Email",
             "placeholder": "Introduce tu correo electrónico"
+            "placeholder": "Introduce tu correo electrónico"
           },
           "password": {
+            "label": "Password",
             "label": "Password",
             "placeholder": "Crea una contraseña"
           },
           "password_confirmation": {
+            "label": "Confirm Password",
+            "placeholder": "Confirma la contraseña"
             "label": "Confirm Password",
             "placeholder": "Confirma la contraseña"
           }
@@ -531,9 +760,12 @@
           "email": {
             "label": "Correo electrónico",
             "placeholder": "usuario@ejemplo.com"
+            "label": "Correo electrónico",
+            "placeholder": "usuario@ejemplo.com"
           },
           "password": {
             "label": "Contraseña",
+            "placeholder": "********"
             "placeholder": "********"
           },
           "remember_me": {
@@ -546,18 +778,25 @@
           "old_password": {
             "label": "Contraseña actual",
             "placeholder": "Introduce tu contraseña"
+            "label": "Contraseña actual",
+            "placeholder": "Introduce tu contraseña"
           },
           "new_password": {
+            "label": "Nueva contraseña",
+            "placeholder": "Introduce tu nueva contraseña"
             "label": "Nueva contraseña",
             "placeholder": "Introduce tu nueva contraseña"
           },
           "password_confirmation": {
             "label": "Confirmar contraseña",
             "placeholder": "Confirma tu nueva contraseña"
+            "label": "Confirmar contraseña",
+            "placeholder": "Confirma tu nueva contraseña"
           }
         },
         "validations": {
           "old_password": {
+            "required": "Introduce tu contraseña actual"
             "required": "Introduce tu contraseña actual"
           }
         }
@@ -567,10 +806,13 @@
           "email": {
             "label": "Correo electrónico",
             "placeholder": "Introduce tu correo electrónico"
+            "label": "Correo electrónico",
+            "placeholder": "Introduce tu correo electrónico"
           }
         },
         "validations": {
           "email": {
+            "required": "Por favor introduce tu correo electrónico"
             "required": "Por favor introduce tu correo electrónico"
           }
         }
@@ -580,8 +822,12 @@
           "new_password": {
             "label": "Nueva contraseña",
             "placeholder": "Introduce tu nueva contraseña"
+            "label": "Nueva contraseña",
+            "placeholder": "Introduce tu nueva contraseña"
           },
           "password_confirmation": {
+            "label": "Confirmar contraseña",
+            "placeholder": "Confirma tu nueva contasena"
             "label": "Confirmar contraseña",
             "placeholder": "Confirma tu nueva contasena"
           }
@@ -591,8 +837,10 @@
         "fields": {
           "full_name": {
             "label": "Nombre completo"
+            "label": "Nombre completo"
           },
           "email": {
+            "label": "Correo electrónico"
             "label": "Correo electrónico"
           },
           "language": {
@@ -610,16 +858,23 @@
           "full_name": {
             "label": "Nombre completo",
             "placeholder": "Introduce el nombre completo"
+            "label": "Nombre completo",
+            "placeholder": "Introduce el nombre completo"
           },
           "email": {
+            "label": "Correo electrónico",
+            "placeholder": "Introduce el correo electrónico"
             "label": "Correo electrónico",
             "placeholder": "Introduce el correo electrónico"
           },
           "password": {
             "label": "Contraseña",
             "placeholder": "Introduce la contraseña"
+            "placeholder": "Introduce la contraseña"
           },
           "password_confirmation": {
+            "label": "Confirmar contraseña",
+            "placeholder": "Confirma la contraseña"
             "label": "Confirmar contraseña",
             "placeholder": "Confirma la contraseña"
           }
@@ -629,19 +884,23 @@
         "fields": {
           "emails": {
             "label": "Correos electrónicos"
+            "label": "Correos electrónicos"
           }
         }
       },
       "site_settings": {
         "fields": {
           "value": {
-            "placeholder": "Introduce el enlace aquí..."
+            "placeholder": "Introduce el enlace aquí...",
+            "text_placeholder": "Enter text here..."
           }
         }
       },
       "roles": {
         "fields": {
           "name": {
+            "label": "Nombre del rol",
+            "placeholder": "Introduce un nombre de rol..."
             "label": "Nombre del rol",
             "placeholder": "Introduce un nombre de rol..."
           }

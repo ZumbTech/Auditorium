@@ -62,6 +62,7 @@ class ExternalController < ApplicationController
       lang = extract_language_code(credentials['info']['locale']);
       user.assign_attributes({ id: credentials['uid'], language: lang })
       handle_avatar(user, credentials['info']['image'])
+      user.assign_attributes({ id: credentials['uid'], language: user_info.language })
       user.save!
       create_default_room(user)
 

@@ -29,6 +29,7 @@ import HomepageFeatureCard from './HomepageFeatureCard';
 import PermissionChecker from '../../helpers/PermissionChecker';
 import useRoomConfigValue from '../../hooks/queries/rooms/useRoomConfigValue';
 import useEnv from '../../hooks/queries/env/useEnv';
+import PermissionChecker from '../../helpers/PermissionChecker';
 
 export default function HomePage() {
   const { t } = useTranslation();
@@ -112,15 +113,15 @@ export default function HomePage() {
       <Row className="wide-white">
         <Col lg={10}>
           <div id="homepage-hero">
-            <h1 className="my-4"> {t('homepage.welcome_bbb')} </h1>
+            <h1 className="my-4"> {t('homepage.welcome_bbb', { appName: env.APP_MASTER_NAME })} </h1>
             <p className="text-muted fs-5">
-              {t('homepage.bigbluebutton_description')}
+              {t('homepage.bigbluebutton_description', { appName: env.APP_MASTER_NAME } )}
             </p>
             <p className="text-muted fs-5">
               {t('homepage.greenlight_description')}
             </p>
-            <a href="https://www.lessons80.com/" className="fs-5 text-link fw-bolder">
-              {t('homepage.learn_more')}
+            <a href={ env?.APP_MASTER_URL } className="fs-5 text-link fw-bolder">
+              {t('homepage.learn_more', { appName: env.APP_MASTER_NAME })}
               <ArrowRightIcon className="hi-s ms-2" />
             </a>
           </div>
@@ -139,7 +140,7 @@ export default function HomePage() {
           <Col className="mb-3">
             <HomepageFeatureCard
               title={t('homepage.recording_title')}
-              description={t('homepage.recording_description')}
+              description={t('homepage.recording_description', { appName: env.APP_MASTER_NAME })}
               icon={<VideoCameraIcon className="hi-s text-white" />}
             />
           </Col>
@@ -154,7 +155,7 @@ export default function HomePage() {
         <Col className="mb-3">
           <HomepageFeatureCard
             title={t('homepage.and_more_title')}
-            description={t('homepage.and_more_description')}
+            description={t('homepage.and_more_description', { appName: env.APP_MASTER_NAME })}
             icon={<WrenchScrewdriverIcon className="hi-s text-white" />}
           />
         </Col>

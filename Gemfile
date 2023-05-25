@@ -47,6 +47,9 @@ group :development do
   gem 'rubocop-rails', '~> 2.18', '>= 2.18.0', require: false
   gem 'rubocop-rspec', '~> 2.9.0', require: false
   gem 'web-console', '>= 4.2.1'
+
+  gem 'debase', '~> 0.2.5.beta2'
+  gem 'ruby-debug-ide'
 end
 
 group :test do

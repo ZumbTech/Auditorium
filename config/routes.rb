@@ -92,6 +92,8 @@ Rails.application.routes.draw do
           get '/fallback_mode', to: 'server_tags#fallback_mode'
         end
       end
+      # Custom route
+      resources :room_users, only: %i[index show create destroy], params: [:friendly_id, :event_id]
 
       namespace :admin do
         resources :users, only: %i[update] do

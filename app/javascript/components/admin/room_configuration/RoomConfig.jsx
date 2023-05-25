@@ -76,7 +76,7 @@ export default function RoomConfig() {
                   />
                   <RoomConfigRow
                     title={t('admin.room_configuration.configurations.require_mod_approval')}
-                    subtitle={t('admin.room_configuration.configurations.require_mod_approval_description')}
+                    subtitle={t('admin.room_configuration.configurations.require_mod_approval_description', { appName: env.APP_MASTER_NAME })}
                     settingName="guestPolicy"
                     value={roomConfigs?.guestPolicy}
                   />
@@ -88,13 +88,13 @@ export default function RoomConfig() {
                   />
                   <RoomConfigRow
                     title={t('admin.room_configuration.configurations.allow_users_to_join_as_mods')}
-                    subtitle={t('admin.room_configuration.configurations.allow_users_to_join_as_mods_description')}
+                    subtitle={t('admin.room_configuration.configurations.allow_users_to_join_as_mods_description', { appName: env.APP_MASTER_NAME })}
                     settingName="glAnyoneJoinAsModerator"
                     value={roomConfigs?.glAnyoneJoinAsModerator}
                   />
                   <RoomConfigRow
                     title={t('admin.room_configuration.configurations.mute_users_on_join')}
-                    subtitle={t('admin.room_configuration.configurations.mute_users_on_join_description')}
+                    subtitle={t('admin.room_configuration.configurations.mute_users_on_join_description', { appName: env.APP_MASTER_NAME })}
                     settingName="muteOnStart"
                     value={roomConfigs?.muteOnStart}
                   />
