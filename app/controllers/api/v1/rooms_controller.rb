@@ -27,7 +27,7 @@ module Api
         ensure_authorized(%w[CreateRoom ApiCreateRoom])
       end
       before_action only: %i[create] do
-        ensure_authorized('ApiCreateRoom')
+        ensure_authorized(%w[CreateRoom ApiCreateRoom])
       end
       before_action only: %i[create] do
         ensure_authorized('ManageUsers', user_id: room_params[:user_id])

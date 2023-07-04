@@ -45,6 +45,9 @@ class MeetingStarter
     handle_server_tag(meeting_options: options)
 
     options.merge!(computed_options(access_code: viewer_code['glViewerAccessCode']))
+    cp_options = computed_options(access_code: viewer_code['glViewerAccessCode'])
+
+    options.merge!(options["logoutURL"] ? cp_options.except(:logoutURL) : cp_options);
 
     retries = 0
     begin

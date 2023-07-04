@@ -37,6 +37,7 @@ import PermissionChecker from '../../../../helpers/PermissionChecker';
 import useServerTags from '../../../../hooks/queries/rooms/useServerTags';
 import useServerTagsFallbackMode from '../../../../hooks/queries/rooms/useServerTagsFallbackMode';
 import ServerTagRow from './ServerTagRow';
+import PermissionChecker from '../../../../helpers/PermissionChecker';
 
 export default function RoomSettings() {
   const { t } = useTranslation();
