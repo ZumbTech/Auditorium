@@ -39,7 +39,7 @@ export default function RequireAuthentication({ path }) {
         </Card.Body>
         <Card.Footer className="bg-white">
           {
-            env?.OPENID_CONNECT ? (
+            env?.EXTERNAL_AUTH ? (
               <Form action={process.env.OMNIAUTH_PATH} method="POST" data-turbo="false">
                 { meta && <input type="hidden" name="authenticity_token" value={meta.content} />}
                 {/* <Button variant="brand-outline-color" className="btn btn-lg m-2" type="submit">{t('authentication.sign_up')}</Button> */}
