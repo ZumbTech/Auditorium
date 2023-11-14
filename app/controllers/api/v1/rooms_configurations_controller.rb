@@ -22,6 +22,7 @@ module Api
       before_action only: %i[index] do
         ensure_authorized(%w[CreateRoom ApiCreateRoom ManageSiteSettings ManageRoles ManageRooms], friendly_id: params[:friendly_id])
       end
+      skip_before_action :ensure_authenticated, only: %i[show]
 
       # GET /api/v1/rooms_configurations.json
       # Fetches and returns all rooms configurations.
