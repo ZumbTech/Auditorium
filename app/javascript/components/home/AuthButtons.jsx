@@ -47,7 +47,6 @@ export default function AuthButtons({ direction }) {
         { meta && <input type="hidden" name="authenticity_token" value={meta.content} /> }
         <input type="hidden" name="current_provider" value={env?.CURRENT_PROVIDER} />
         <Stack direction={direction} gap={2}>
-          {/* <Button variant="brand-outline-color" className="btn" type="submit">{t('authentication.sign_up')}</Button> */}
           <Button variant="brand" className="btn" type="submit">{t('authentication.sign_in')}</Button>
         </Stack>
       </Form>
