@@ -26,6 +26,7 @@ import UserBoardIcon from './UserBoardIcon';
 export default function EmptyRoomsList() {
   const { t } = useTranslation();
   const currentUser = useAuth();
+  const canCreate = currentUser?.permissions.CreateRoom;
   const mutationWrapper = (args) => useCreateRoom({ userId: currentUser.id, ...args });
 
   const adminAccess = () => {
