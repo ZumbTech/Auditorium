@@ -27,10 +27,12 @@ import PropTypes from 'prop-types';
 import { ChevronDownIcon } from '@heroicons/react/20/solid';
 import useDeleteSession from '../../hooks/mutations/sessions/useDeleteSession';
 import Avatar from '../users/user/Avatar';
+import useSiteSetting from '../../hooks/queries/site_settings/useSiteSetting';
 
 export default function NavbarSignedIn({ currentUser }) {
   const { t } = useTranslation();
   const deleteSession = useDeleteSession({ showToast: true });
+  const { data: helpCenter } = useSiteSetting('HelpCenter');
 
   const adminAccess = () => {
     const { permissions } = currentUser;
@@ -59,7 +61,7 @@ export default function NavbarSignedIn({ currentUser }) {
       </Navbar.Toggle>
       <Navbar.Collapse id="navbar-menu" className="bg-white w-100 position-absolute">
         <Nav className="d-block d-sm-none text-black px-2">
-          <NavDropdown.Item href="https://www.lessons80.com">
+          <NavDropdown.Item href={env?.APP_MASTER_URL}>
             <BuildingLibraryIcon className="hi-s me-3" />
             {t('dashboard')}
           </NavDropdown.Item>
@@ -67,10 +69,15 @@ export default function NavbarSignedIn({ currentUser }) {
             <IdentificationIcon className="hi-s me-3" />
             {t('user.profile.profile')}
           </Nav.Link>
-          <Nav.Link eventKey={2} href="https://www.lessons80.com/help">
-            <QuestionMarkCircleIcon className="hi-s me-3" />
-            {t('help_center')}
-          </Nav.Link>
+          {
+            helpCenter
+            && (
+              <Nav.Link eventKey={2} href={helpCenter}>
+                <QuestionMarkCircleIcon className="hi-s me-3" />
+                {t('help_center')}
+              </Nav.Link>
+            )
+          }
           {
             adminAccess()
             && (
@@ -105,7 +112,7 @@ export default function NavbarSignedIn({ currentUser }) {
           align="end"
         >
 
-          <NavDropdown.Item href="https://www.lessons80.com">
+          <NavDropdown.Item href={env?.APP_MASTER_URL}>
             <BuildingLibraryIcon className="hi-s me-3" />
             {t('dashboard')}
           </NavDropdown.Item>
@@ -113,10 +120,15 @@ export default function NavbarSignedIn({ currentUser }) {
             <IdentificationIcon className="hi-s me-3" />
             { t('user.profile.profile') }
           </NavDropdown.Item>
-          <NavDropdown.Item href="https://www.lessons80.com/help">
-            <QuestionMarkCircleIcon className="hi-s me-3" />
-            {t('help_center')}
-          </NavDropdown.Item>
+          {
+            helpCenter
+            && (
+              <NavDropdown.Item href={helpCenter}>
+                <QuestionMarkCircleIcon className="hi-s me-3" />
+                {t('help_center')}
+              </NavDropdown.Item>
+            )
+          }
           {
             adminAccess()
             && (
