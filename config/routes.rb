@@ -87,6 +87,7 @@ Rails.application.routes.draw do
       resources :locales, only: %i[index show], param: :name
       # Custom route
       resources :room_users, only: %i[index show create destroy], params: [:friendly_id, :event_id]
+      resources :server_tags, only: :show, param: :friendly_id
 
       namespace :admin do
         resources :users, only: %i[update] do

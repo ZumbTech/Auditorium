@@ -42,6 +42,9 @@ class MeetingStarter
     cp_options = computed_options(access_code: viewer_code['glViewerAccessCode'])
 
     options.merge!(options["logoutURL"] ? cp_options.except(:logoutURL) : cp_options);
+    handle_server_tag(meeting_options: options)
+
+    options.merge!(computed_options(access_code: viewer_code['glViewerAccessCode']))
 
     retries = 0
     begin
@@ -73,6 +76,23 @@ class MeetingStarter
       'meta_bbb-origin': 'greenlight',
       'meta_bbb-origin-server-name': URI(@base_url).host
     }
+  end
+
+  def handle_server_tag(meeting_options:)
+    if meeting_options['serverTag'].present?
+      tag_names = Rails.configuration.server_tag_names
+      tag_roles = Rails.configuration.server_tag_roles
+      tag = meeting_options.delete('serverTag')
+      tag_required = meeting_options.delete('serverTagRequired')
+
+      if tag_names.key?(tag) && !(tag_roles.key?(tag) && tag_roles[tag].exclude?(@room.user.role_id))
+        tag_param = tag_required == 'true' ? "#{tag} !" : tag
+        meeting_options.store('meta_server-tag', tag_param)
+      end
+    else
+      meeting_options.delete('serverTag')
+      meeting_options.delete('serverTagRequired')
+    end
   end
 
   def presentation_url
