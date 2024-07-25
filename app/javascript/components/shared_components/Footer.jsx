@@ -19,18 +19,21 @@ import { useTranslation } from 'react-i18next';
 import { Container } from 'react-bootstrap';
 import useEnv from '../../hooks/queries/env/useEnv';
 import useSiteSetting from '../../hooks/queries/site_settings/useSiteSetting';
+import { useAuth } from '../../contexts/auth/AuthProvider';
 
 export default function Footer() {
   const { t } = useTranslation();
   const { data: env } = useEnv();
   const { data: links } = useSiteSetting(['Terms', 'PrivacyPolicy']);
   const year = (new Date).getFullYear();
+  const currentUser = useAuth();
+  const isAdmin = currentUser && currentUser.role && currentUser?.role.name === 'Administrator';
 
   return (
     <footer id="footer" className="footer background-whitesmoke text-center">
       <Container id="footer-container" className="py-3">
-        <a href="https://www.lessons80.com" target="_blank" rel="noreferrer">&copy; {year} <b>Lessons 8.0</b>. { t('homepage.footer_copyright') }</a>
-        <span className="text-muted"> {env?.VERSION_TAG} </span>
+        <a href={env?.APP_MASTER_URL} target="_blank" rel="noreferrer">&copy; {year} <b>{env?.APP_MASTER_NAME}</b>. { t('homepage.footer_copyright') }</a>
+        { isAdmin && <span className="text-muted"> {env?.VERSION_TAG} </span> }
         { links?.Terms
           && (
             <a className="ps-3" href={links?.Terms} target="_blank" rel="noreferrer">
