@@ -27,7 +27,7 @@ export default function Footer() {
   const { data: links } = useSiteSetting(['Terms', 'PrivacyPolicy']);
   const year = (new Date).getFullYear();
   const currentUser = useAuth();
-  const isAdmin = currentUser && currentUser.role && currentUser?.role.name === 'Administrator';
+  const isAdmin = currentUser?.role?.name === 'Administrator' || currentUser?.role?.name === 'SuperAdmin';
 
   return (
     <footer id="footer" className="footer background-whitesmoke text-center">
